@@ -1,4 +1,4 @@
-import { cn } from "../../lib/utils"
+import { cn } from "@/lib/utils";
 
 type Props = React.HTMLAttributes<HTMLDivElement>;
 
@@ -7,7 +7,7 @@ function Center({ children, className, ...props }: Props) {
     <div
       className={cn(
         "flex items-center justify-center min-h-screen w-full",
-        className
+        className,
       )}
       {...props}
     >

@@ -1,4 +1,4 @@
-import { cn } from "../../lib/utils";
+import { cn } from "@/lib/utils";
 
 type Props = React.HTMLAttributes<HTMLDivElement>;
 
@@ -7,7 +7,7 @@ function Container({ children, className, ...props }: Props) {
     <div
       className={cn(
         "container mx-auto px-6 sm:px-10 md:px-12 lg:px-36",
-        className
+        className,
       )}
       {...props}
     >
